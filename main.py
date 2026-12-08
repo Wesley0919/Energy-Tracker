@@ -10,9 +10,9 @@ from pathlib import Path
 
 import pandas as pd
 
-from energy_tracker.analysis import analyze, load_appliances, print_summary
-from energy_tracker.plots import bar_chart, pie_chart
-from energy_tracker.report import build_report
+from analysis import analyze, load_appliances, print_summary
+from plots import bar_chart, pie_chart
+from report import build_report
 
 
 def run(df, price, out_dir, name, title, title_prefix=""):
@@ -32,9 +32,9 @@ def run(df, price, out_dir, name, title, title_prefix=""):
 
 def main():
     parser = argparse.ArgumentParser(description="Household energy consumption analysis")
-    parser.add_argument("--data", default="data/energy_usage.csv",
+    parser.add_argument("--data", default="energy_usage.csv",
                         help="appliance CSV (Appliance, Power_Watts, Hours_Per_Day)")
-    parser.add_argument("--extra", default="data/extra_appliances.csv",
+    parser.add_argument("--extra", default="extra_appliances.csv",
                         help="extra appliances to add for the extended report")
     parser.add_argument("--price", type=float, default=0.15,
                         help="electricity price in $/kWh (default 0.15)")
