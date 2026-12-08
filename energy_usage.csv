@@ -1,0 +1,21 @@
+Appliance,Power_Watts,Hours_Per_Day
+Refrigerator,150,24
+Television,120,4
+Laptop,60,6
+Desktop Computer,200,5
+Microwave,1000,0.5
+Air Conditioner,2000,6
+Ceiling Fan,75,10
+LED Lighting,100,5
+Electric Oven,2400,1
+Dishwasher,1800,1
+Washing Machine,500,1
+Clothes Dryer,3000,0.75
+Coffee Maker,900,0.25
+Toaster,800,0.2
+Gaming Console,180,3
+Router,15,24
+Phone Charger,10,3
+Vacuum Cleaner,1200,0.3
+Electric Kettle,1500,0.2
+Space Heater,1500,2
